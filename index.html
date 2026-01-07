@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booyah Central | Ultimate Free Fire Fan Site</title>
+    <style>
+        /* --- CSS STYLING --- */
+        :root {
+            --primary: #FFA500; /* Orange */
+            --secondary: #FFD700; /* Gold */
+            --dark: #1a1a1a;
+            --darker: #0f0f0f;
+            --text: #f0f0f0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--darker);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: var(--dark);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid var(--primary);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary);
+            text-transform: uppercase;
+        }
+
+        .nav-links a {
+            color: var(--text);
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        /* Hero Section */
+        header {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://wallpaperaccess.com/full/1247345.jpg'); /* Placeholder BG */
+            background-size: cover;
+            background-position: center;
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        header h1 {
+            font-size: 4rem;
+            margin-bottom: 0;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        header span {
+            color: var(--primary);
+        }
+
+        header p {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            background-color: var(--primary);
+            color: var(--darker);
+            padding: 15px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            text-transform: uppercase;
+            transition: transform 0.2s;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            background-color: var(--secondary);
+        }
+
+        /* Sections */
+        section {
+            padding: 60px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            border-bottom: 2px solid var(--primary);
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+
+        .section-center {
+            text-align: center;
+        }
+
+        /* Character Grid */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background-color: var(--dark);
+            border: 1px solid #333;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary);
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card h3 {
+            color: var(--secondary);
+        }
+
+        /* Weapon Table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: var(--dark);
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #333;
+        }
+
+        th {
+            background-color: #333;
+            color: var(--primary);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+            border-top: 1px solid #333;
+            font-size: 0.9rem;
+            color: #888;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            header h1 { font-size: 2.5rem; }
+            nav { flex-direction: column; gap: 10px; }
+            .nav-links { margin-top: 10px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Booyah Central</div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#characters">Characters</a>
+            <a href="#weapons">Weapons</a>
+            <a href="#tips">Tips</a>
+        </div>
+    </nav>
+
+    <header id="home">
+        <h1>Battle In <span>Style</span></h1>
+        <p>Survival is the only victory. Are you ready to get the Booyah?</p>
+        <a href="https://ff.garena.com/" target="_blank" class="btn">Download Free Fire</a>
+    </header>
+
+    <section id="characters">
+        <div class="section-center">
+            <h2>Top Tier Characters</h2>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <div class="card-content">
+                    <h3>DJ Alok</h3>
+                    <p><strong>Ability: Drop the Beat</strong></p>
+                    <p>Creates a 5m aura that increases moving and sprinting speed and restores HP for 10 seconds.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-content">
+                    <h3>Kelly "The Swift"</h3>
+                    <p><strong>Ability: Dash</strong></p>
+                    <p>Increases sprinting speed. Essential for rotating quickly into the safe zone.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-content">
+                    <h3>Chrono</h3>
+                    <p><strong>Ability: Time Turner</strong></p>
+                    <p>Creates a force field that blocks damage from enemies. You cannot attack from inside the field.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="weapons">
+        <div class="section-center">
+            <h2>Weapon Meta</h2>
+            <p>Master these weapons to dominate the battlefield.</p>
+        </div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Weapon Name</th>
+                    <th>Type</th>
+                    <th>Best Range</th>
+                    <th>Damage</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>M1887</td>
+                    <td>Shotgun</td>
+                    <td>Close</td>
+                    <td>High (One-tap potential)</td>
+                </tr>
+                <tr>
+                    <td>MP40</td>
+                    <td>SMG</td>
+                    <td>Close/Mid</td>
+                    <td>Fast Fire Rate</td>
+                </tr>
+                <tr>
+                    <td>Groza</td>
+                    <td>AR</td>
+                    <td>Mid/Long</td>
+                    <td>High + Stable</td>
+                </tr>
+                <tr>
+                    <td>AWM</td>
+                    <td>Sniper</td>
+                    <td>Long</td>
+                    <td>Extreme</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="tips">
+        <div class="section-center">
+            <h2>Survivor Tips</h2>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <div class="card-content">
+                    <h3>1. Gloo Wall Mastery</h3>
+                    <p>Always carry Gloo Walls. They are your instant cover in open fields. Practice "crouch-placing" for speed.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-content">
+                    <h3>2. Safe Zone Rotation</h3>
+                    <p>Don't wait until the last second. Move to the safe zone early to catch enemies running in from the storm.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-content">
+                    <h3>3. High Ground</h3>
+                    <p>High ground gives you a headshot angle. Always try to hold hills or tops of buildings.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Booyah Central Fan Site. Not affiliated with Garena.</p>
+        <p>Made for Free Fire Lovers.</p>
+    </footer>
+
+</body>
+</html>
